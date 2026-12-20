@@ -6,7 +6,7 @@ central diffusion, and an explicitly gauged pressure Poisson solve. See
 """
 
 from collections.abc import Callable
-from typing import Any
+from typing import Any, cast
 
 import numpy as np
 from numpy.typing import NDArray
@@ -270,7 +270,8 @@ def solve(model: dict[str, Any], cancel: Callable[[], bool] | None = None) -> di
         pressure = np.concatenate(([0.0], solution)).reshape(ny, nx)
         pressure -= np.mean(pressure)
         residual_vector = matrix @ pressure.ravel() - rhs
-        pressure_residual = float(np.linalg.norm(residual_vector) / max(np.linalg.norm(rhs), 1.0))
+        scale = cast(float, max(np.linalg.norm(rhs), 1.0))
+        pressure_residual = float(np.linalg.norm(residual_vector) / scale)
         un, vn = predictor_u, predictor_v
         un[:, 1:-1] -= dt / rho * (pressure[:, 1:] - pressure[:, :-1]) / dx
         if periodic:
