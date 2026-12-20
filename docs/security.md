@@ -1,0 +1,11 @@
+# Security design and limits
+
+UEMW binds localhost by default. Host validation blocks arbitrary hosts, and mutating browser-origin requests are restricted to the server's own origin or local Vite origins. There is no CORS wildcard, arbitrary expression evaluation, Python execution, shell command execution, or user-specified artifact path in the API. Model IDs have a restricted alphabet; run IDs must be canonical UUIDs. SQL parameters are bound.
+
+Request bodies are streamed into a 2,000,000-byte budget. Models enforce <=16,384 cells, <=512 cells per axis, <=50,000 steps, <=20,000 pressure/iterative iterations, and <=100 stored frames. One worker accepts at most four outstanding runs. Array payloads are limited to 128 MiB, result retention to 512 MiB, runs to 1,000, and saved models to 1,000 / 16 MiB with paginated retrieval. These do not impose hard OS process memory or execution-time limits. A trusted local user can change storage files; no defense against a compromised local account is claimed.
+
+Arrays use NPZ without pickle and a persisted SHA-256 checksum; corrupted results fail explicitly. Generated artifact names stay in the data directory. Cancel publication is serialized with state updates; executor ownership uses a process lock. SQLite connections close deterministically. Run provenance includes versions, environment, original settings and measured elapsed time.
+
+No external security audit, authentication, multi-user isolation, network transport security or public hosting is provided. Keep the service local. Dependency locks/inventories record the tested environment; an npm audit is a dependency check, not a comprehensive product audit.
+
+Admission limits can be reduced before startup with `UEMW_MAX_CELLS`, `UEMW_MAX_STEPS`, `UEMW_MAX_ITERATIONS`, `UEMW_MAX_FRAMES`, `UEMW_MAX_PAYLOAD`, `UEMW_MAX_RUNS`, `UEMW_MAX_ARRAY_BYTES`, and `UEMW_MAX_STORAGE_BYTES`. Defaults are their documented ceilings. `UEMW_MAX_WORKERS` defaults 1 (ceiling 2), `UEMW_MAX_PENDING` defaults 4 (ceiling 8), and `UEMW_MAX_RUN_SECONDS` defaults 120 (ceiling 3600). Run wall-time checks are cooperative at cancellation checkpoints, not a hard native-solver deadline. Fluid frame histories compact their sampling cadence when reaching the configured stored-frame budget and retain the final computed frame.

@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-15",
+  "command": "npm audit --json",
+  "exit_code": 0,
+  "vulnerabilities": {"info": 0, "low": 0, "moderate": 0, "high": 0, "critical": 0, "total": 0},
+  "scope": "installed frontend dependency lockfile; not an external application security audit"
+}

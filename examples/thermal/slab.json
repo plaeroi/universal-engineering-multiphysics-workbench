@@ -1,0 +1,55 @@
+{
+  "id": "thermal-example",
+  "schema_version": "1.0",
+  "physics": "thermal",
+  "geometry": {
+    "kind": "rectangle",
+    "length": 1.0,
+    "height": 1.0
+  },
+  "mesh": {
+    "nx": 24,
+    "ny": 24
+  },
+  "material": {
+    "conductivity": 10.0,
+    "density": 1000.0,
+    "specific_heat": 1000.0
+  },
+  "equation": {
+    "source": 0.0
+  },
+  "boundaries": {
+    "left": {
+      "kind": "dirichlet",
+      "value": 400.0
+    },
+    "right": {
+      "kind": "dirichlet",
+      "value": 300.0
+    },
+    "bottom": {
+      "kind": "insulated"
+    },
+    "top": {
+      "kind": "insulated"
+    }
+  },
+  "initial": {
+    "value": 300.0
+  },
+  "solver": {
+    "method": "steady",
+    "dt": 0.001,
+    "final_time": 0.1,
+    "max_steps": 10000,
+    "tolerance": 1e-08,
+    "max_iterations": 2000,
+    "output_interval": 10
+  },
+  "outputs": [],
+  "unit_system": "SI",
+  "provenance": {
+    "description": "UEMW reproducible input example"
+  }
+}

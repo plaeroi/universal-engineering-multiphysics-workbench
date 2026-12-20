@@ -1,0 +1,1975 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-12-15T14:23:53.119422+00:00",
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.3",
+    "cpu_identifier": "AMD Ryzen 7 7445HS w/ Radeon 740M Graphics",
+    "logical_cpu_count": 12,
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "passed": true,
+  "case_count": 43,
+  "checks": [
+    {
+      "name": "thermal_linear_slab n=8 discrete balance",
+      "actual": 0.0,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal linear n=8 Linf",
+      "actual": 1.7053025658242404e-13,
+      "limit": 1e-09,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal_source_slab n=8 discrete balance",
+      "actual": 1.8189894035458565e-12,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal_transient_sine n=8 discrete balance",
+      "actual": 4.618527782440651e-14,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal transient n=8 final time",
+      "actual": 0.0,
+      "limit": 1e-12,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "electric_parallel_plate n=8 discrete balance",
+      "actual": 4.1359030627651384e-25,
+      "limit": 1e-17,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "parallel plate n=8 potential Linf",
+      "actual": 1.4210854715202004e-14,
+      "limit": 1e-09,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "parallel plate n=8 field Linf",
+      "actual": 5.684341886080802e-14,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "electric_charged_slab_gauss n=8 discrete balance",
+      "actual": 6.462348535570529e-27,
+      "limit": 1e-20,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "charged slab n=8 Gauss law",
+      "actual": 6.462348535570529e-27,
+      "limit": 1e-20,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal_mms_2d n=8 discrete balance",
+      "actual": 1.7763568394002505e-15,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "electrostatics_mms_2d n=8 discrete balance",
+      "actual": 1.7763568394002505e-15,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal_linear_slab n=16 discrete balance",
+      "actual": 0.0,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal linear n=16 Linf",
+      "actual": 2.2737367544323206e-13,
+      "limit": 1e-09,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal_source_slab n=16 discrete balance",
+      "actual": 0.0,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal_transient_sine n=16 discrete balance",
+      "actual": 1.056932319443149e-13,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal transient n=16 final time",
+      "actual": 0.0,
+      "limit": 1e-12,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "electric_parallel_plate n=16 discrete balance",
+      "actual": 4.1359030627651384e-25,
+      "limit": 1e-17,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "parallel plate n=16 potential Linf",
+      "actual": 6.394884621840902e-14,
+      "limit": 1e-09,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "parallel plate n=16 field Linf",
+      "actual": 3.410605131648481e-13,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "electric_charged_slab_gauss n=16 discrete balance",
+      "actual": 1.6155871338926322e-26,
+      "limit": 1e-20,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "charged slab n=16 Gauss law",
+      "actual": 1.6155871338926322e-26,
+      "limit": 1e-20,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal_mms_2d n=16 discrete balance",
+      "actual": 3.552713678800501e-15,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "electrostatics_mms_2d n=16 discrete balance",
+      "actual": 3.552713678800501e-15,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal_linear_slab n=32 discrete balance",
+      "actual": 0.0,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal linear n=32 Linf",
+      "actual": 6.821210263296962e-13,
+      "limit": 1e-09,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal_source_slab n=32 discrete balance",
+      "actual": 0.0,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal_transient_sine n=32 discrete balance",
+      "actual": 4.973799150320701e-14,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal transient n=32 final time",
+      "actual": 0.0,
+      "limit": 1e-12,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "electric_parallel_plate n=32 discrete balance",
+      "actual": 1.0960143116327617e-23,
+      "limit": 1e-17,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "parallel plate n=32 potential Linf",
+      "actual": 1.8474111129762605e-13,
+      "limit": 1e-09,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "parallel plate n=32 field Linf",
+      "actual": 9.237055564881302e-13,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "electric_charged_slab_gauss n=32 discrete balance",
+      "actual": 3.2311742677852644e-26,
+      "limit": 1e-20,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "charged slab n=32 Gauss law",
+      "actual": 3.2311742677852644e-26,
+      "limit": 1e-20,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal_mms_2d n=32 discrete balance",
+      "actual": 3.552713678800501e-14,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "electrostatics_mms_2d n=32 discrete balance",
+      "actual": 3.552713678800501e-14,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "bar_tip n=8 displacement Linf",
+      "actual": 0.0,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "bar_tip n=8 force equilibrium",
+      "actual": 0.0,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_tip n=8 displacement Linf",
+      "actual": 8.994541222939745e-16,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_tip n=8 force equilibrium",
+      "actual": 5.529727786779404e-10,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_tip n=8 moment equilibrium",
+      "actual": 7.776179700158536e-10,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_uniform n=8 displacement Linf",
+      "actual": 3.389215991189687e-16,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_uniform n=8 force equilibrium",
+      "actual": 2.1464074961841106e-10,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_uniform n=8 moment equilibrium",
+      "actual": 2.951310307253152e-10,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "bar_tip n=16 displacement Linf",
+      "actual": 1.2705494208814505e-21,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "bar_tip n=16 force equilibrium",
+      "actual": 6.821210263296962e-13,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_tip n=16 displacement Linf",
+      "actual": 1.992763593028357e-15,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_tip n=16 force equilibrium",
+      "actual": 3.958120942115784e-09,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_tip n=16 moment equilibrium",
+      "actual": 3.0577211873605847e-09,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_uniform n=16 displacement Linf",
+      "actual": 1.0161142760534148e-15,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_uniform n=16 force equilibrium",
+      "actual": 1.82626536116004e-09,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_uniform n=16 moment equilibrium",
+      "actual": 1.463831722503528e-09,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "bar_tip n=32 displacement Linf",
+      "actual": 2.541098841762901e-20,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "bar_tip n=32 force equilibrium",
+      "actual": 3.865352482534945e-12,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_tip n=32 displacement Linf",
+      "actual": 3.657144032054305e-14,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_tip n=32 force equilibrium",
+      "actual": 3.3585820347070694e-08,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_tip n=32 moment equilibrium",
+      "actual": 3.6254277802072465e-08,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_uniform n=32 displacement Linf",
+      "actual": 1.464345138202372e-14,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_uniform n=32 force equilibrium",
+      "actual": 1.4435499906539917e-08,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "beam_uniform n=32 moment equilibrium",
+      "actual": 1.4876604836899787e-08,
+      "limit": 0.001,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_free n=8 displacement Linf",
+      "actual": 4.336808689942018e-19,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_free n=8 stress Linf Pa",
+      "actual": 8.673617379884035e-08,
+      "limit": 0.01,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_free n=8 force equilibrium",
+      "actual": 0.0,
+      "limit": 1e-05,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_free n=8 heat balance",
+      "actual": 3.637978807091713e-12,
+      "limit": 1e-07,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_restrained n=8 displacement Linf",
+      "actual": 2.7284841053187846e-19,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_restrained n=8 stress Linf Pa",
+      "actual": 7.450580596923828e-08,
+      "limit": 0.01,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_restrained n=8 force equilibrium",
+      "actual": 0.0,
+      "limit": 1e-05,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_restrained n=8 heat balance",
+      "actual": 3.637978807091713e-12,
+      "limit": 1e-07,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_free n=16 displacement Linf",
+      "actual": 1.0842021724855044e-18,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_free n=16 stress Linf Pa",
+      "actual": 2.38524477946811e-07,
+      "limit": 0.01,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_free n=16 force equilibrium",
+      "actual": 1.1641532182693481e-10,
+      "limit": 1e-05,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_free n=16 heat balance",
+      "actual": 7.275957614183426e-12,
+      "limit": 1e-07,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_restrained n=16 displacement Linf",
+      "actual": 9.15557999784748e-19,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_restrained n=16 stress Linf Pa",
+      "actual": 1.043081283569336e-07,
+      "limit": 0.01,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_restrained n=16 force equilibrium",
+      "actual": 0.0,
+      "limit": 1e-05,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_restrained n=16 heat balance",
+      "actual": 7.275957614183426e-12,
+      "limit": 1e-07,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_free n=32 displacement Linf",
+      "actual": 8.239936510889834e-18,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_free n=32 stress Linf Pa",
+      "actual": 1.691355389077387e-06,
+      "limit": 0.01,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_free n=32 force equilibrium",
+      "actual": 1.3969838619232178e-09,
+      "limit": 1e-05,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_free n=32 heat balance",
+      "actual": 1.4551915228366852e-11,
+      "limit": 1e-07,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_restrained n=32 displacement Linf",
+      "actual": 7.965657763027907e-19,
+      "limit": 1e-10,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_restrained n=32 stress Linf Pa",
+      "actual": 5.960464477539063e-08,
+      "limit": 0.01,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_restrained n=32 force equilibrium",
+      "actual": 0.0,
+      "limit": 1e-05,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "coupled_restrained n=32 heat balance",
+      "actual": 1.4551915228366852e-11,
+      "limit": 1e-07,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "couette n=6 mass divergence",
+      "actual": 0.0,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "couette n=6 completed",
+      "actual": 0.0,
+      "limit": 0,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "couette n=6 Linf",
+      "actual": 8.17298278499301e-08,
+      "limit": 1e-05,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "poiseuille n=6 mass divergence",
+      "actual": 0.0,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "poiseuille n=6 completed",
+      "actual": 0.0,
+      "limit": 0,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "couette n=12 mass divergence",
+      "actual": 0.0,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "couette n=12 completed",
+      "actual": 0.0,
+      "limit": 0,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "couette n=12 Linf",
+      "actual": 8.638450699205436e-08,
+      "limit": 1e-05,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "poiseuille n=12 mass divergence",
+      "actual": 0.0,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "poiseuille n=12 completed",
+      "actual": 0.0,
+      "limit": 0,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "couette n=24 mass divergence",
+      "actual": 0.0,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "couette n=24 completed",
+      "actual": 0.0,
+      "limit": 0,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "couette n=24 Linf",
+      "actual": 8.776467569360236e-08,
+      "limit": 1e-05,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "poiseuille n=24 mass divergence",
+      "actual": 0.0,
+      "limit": 1e-08,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "poiseuille n=24 completed",
+      "actual": 0.0,
+      "limit": 0,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "cavity max divergence",
+      "actual": 5.7832780231414915e-11,
+      "limit": 1e-07,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "cavity boundary volume flux",
+      "actual": 0.0,
+      "limit": 1e-12,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "cavity completed",
+      "actual": 0.0,
+      "limit": 0,
+      "comparison": "<=",
+      "passed": true
+    },
+    {
+      "name": "thermal_source_slab n=8->16 l2 order",
+      "actual": 1.9999999999879285,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "thermal_source_slab n=8->16 linf order",
+      "actual": 1.9999999999790061,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "thermal_source_slab n=16->32 l2 order",
+      "actual": 2.0000000003768417,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "thermal_source_slab n=16->32 linf order",
+      "actual": 1.9999999999664098,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "thermal_transient_sine n=8->16 l2 order",
+      "actual": 1.9964868382177554,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "thermal_transient_sine n=8->16 linf order",
+      "actual": 1.975459821217948,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "thermal_transient_sine n=16->32 l2 order",
+      "actual": 2.001690291790272,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "thermal_transient_sine n=16->32 linf order",
+      "actual": 1.996465377992741,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "electric_charged_slab_gauss n=8->16 l2 order",
+      "actual": 2.0000000000002753,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "electric_charged_slab_gauss n=8->16 linf order",
+      "actual": 2.000000000000036,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "electric_charged_slab_gauss n=16->32 l2 order",
+      "actual": 2.0000000000017932,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "electric_charged_slab_gauss n=16->32 linf order",
+      "actual": 2.000000000000072,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "thermal_mms_2d n=8->16 l2 order",
+      "actual": 2.008366739526423,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "thermal_mms_2d n=8->16 linf order",
+      "actual": 1.9663127055241625,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "thermal_mms_2d n=16->32 l2 order",
+      "actual": 2.002087242823203,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "thermal_mms_2d n=16->32 linf order",
+      "actual": 1.9916374152276237,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "electrostatics_mms_2d n=8->16 l2 order",
+      "actual": 2.008366739526423,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "electrostatics_mms_2d n=8->16 linf order",
+      "actual": 1.9663127055241625,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "electrostatics_mms_2d n=16->32 l2 order",
+      "actual": 2.002087242823203,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "electrostatics_mms_2d n=16->32 linf order",
+      "actual": 1.9916374152276237,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "poiseuille n=6->12 l2 order",
+      "actual": 2.000014178519902,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "poiseuille n=6->12 linf order",
+      "actual": 2.0000019839752845,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "poiseuille n=12->24 l2 order",
+      "actual": 2.00005676726969,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    },
+    {
+      "name": "poiseuille n=12->24 linf order",
+      "actual": 2.0000039130937184,
+      "limit": 1.85,
+      "comparison": ">=",
+      "passed": true
+    }
+  ],
+  "measurements": [
+    {
+      "physics": "thermal",
+      "case": "thermal_linear_slab",
+      "nx": 8,
+      "ny": 1,
+      "field": "temperature",
+      "units": "K",
+      "l2": 9.638270602075164e-14,
+      "linf": 1.7053025658242404e-13,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.0032167999888770282,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": 0.0,
+        "integrated_source": 0.0,
+        "outward_flux_sum": 0.0,
+        "outward_boundary_flux": {
+          "left": 200.0,
+          "right": -200.0
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 1.3923737144427707e-16
+      }
+    },
+    {
+      "physics": "thermal",
+      "case": "thermal_source_slab",
+      "nx": 8,
+      "ny": 1,
+      "field": "temperature",
+      "units": "K",
+      "l2": 0.01953125000010658,
+      "linf": 0.01953125000017053,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.001991099998122081,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": 1.8189894035458565e-12,
+        "integrated_source": 20.0,
+        "outward_flux_sum": 20.00000000000182,
+        "outward_boundary_flux": {
+          "left": 210.0,
+          "right": -189.99999999999818
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 1.3920690967124087e-16
+      }
+    },
+    {
+      "physics": "thermal",
+      "case": "thermal_transient_sine",
+      "nx": 8,
+      "ny": 1,
+      "field": "temperature",
+      "units": "K",
+      "l2": 0.0014664816883310646,
+      "linf": 0.0020340685341521114,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.03572929999791086,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": -4.618527782440651e-14,
+        "integrated_source": 0.0,
+        "outward_flux_sum": 5.150085462852591,
+        "outward_boundary_flux": {
+          "left": 2.575042731426294,
+          "right": 2.575042731426297
+        },
+        "storage_rate": -5.150085462852637,
+        "relative_linear_residual": 1.2540994547199716e-16,
+        "final_time": 0.02,
+        "dt": 0.0005
+      }
+    },
+    {
+      "physics": "electrostatics",
+      "case": "electric_parallel_plate",
+      "nx": 8,
+      "ny": 1,
+      "field": "potential",
+      "units": "V",
+      "l2": 1.0433733987432285e-14,
+      "linf": 1.4210854715202004e-14,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.0016181999817490578,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": -4.1359030627651384e-25,
+        "integrated_source": 0.0,
+        "outward_flux_sum": -4.1359030627651384e-25,
+        "outward_boundary_flux": {
+          "left": -8.854187812799999e-10,
+          "right": 8.854187812799995e-10
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 1.9032511623683955e-16,
+        "electric_field_linf": 5.684341886080802e-14
+      }
+    },
+    {
+      "physics": "electrostatics",
+      "case": "electric_charged_slab_gauss",
+      "nx": 8,
+      "ny": 1,
+      "field": "potential",
+      "units": "V",
+      "l2": 0.003906249999999954,
+      "linf": 0.003906249999999986,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.002031699987128377,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": -6.462348535570529e-27,
+        "integrated_source": 1.77083756256e-11,
+        "outward_flux_sum": 1.7708375625599995e-11,
+        "outward_boundary_flux": {
+          "left": 8.854187812799997e-12,
+          "right": 8.854187812799999e-12
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 1.487964187457154e-15,
+        "analytic_total_charge": 1.77083756256e-11,
+        "gauss_continuum_charge_error": 6.462348535570529e-27,
+        "electric_field_linf": 2.220446049250313e-16
+      }
+    },
+    {
+      "physics": "thermal",
+      "case": "thermal_mms_2d",
+      "nx": 8,
+      "ny": 8,
+      "field": "temperature",
+      "units": "K",
+      "l2": 0.006475373360939741,
+      "linf": 0.01245783827448077,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.006102199986344203,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": 1.7763568394002505e-15,
+        "integrated_source": 8.103605973775036,
+        "outward_flux_sum": 8.103605973775037,
+        "outward_boundary_flux": {
+          "left": 2.02590149344376,
+          "right": 2.02590149344376,
+          "bottom": 2.0259014934437585,
+          "top": 2.02590149344376
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 1.6636050664337529e-15,
+        "continuum_total_source": 8.0,
+        "source_quadrature_error": 0.10360597377503566
+      }
+    },
+    {
+      "physics": "electrostatics",
+      "case": "electrostatics_mms_2d",
+      "nx": 8,
+      "ny": 8,
+      "field": "potential",
+      "units": "V",
+      "l2": 0.006475373360939741,
+      "linf": 0.01245783827448077,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.006991400005063042,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": 1.7763568394002505e-15,
+        "integrated_source": 8.103605973775036,
+        "outward_flux_sum": 8.103605973775037,
+        "outward_boundary_flux": {
+          "left": 2.02590149344376,
+          "right": 2.02590149344376,
+          "bottom": 2.0259014934437585,
+          "top": 2.02590149344376
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 1.6636050664337529e-15,
+        "continuum_total_source": 8.0,
+        "source_quadrature_error": 0.10360597377503566
+      }
+    },
+    {
+      "physics": "thermal",
+      "case": "thermal_linear_slab",
+      "nx": 16,
+      "ny": 1,
+      "field": "temperature",
+      "units": "K",
+      "l2": 1.1189638192393845e-13,
+      "linf": 2.2737367544323206e-13,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.002813099999912083,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": 0.0,
+        "integrated_source": 0.0,
+        "outward_flux_sum": 0.0,
+        "outward_boundary_flux": {
+          "left": 200.0,
+          "right": -200.0
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 2.2737367544323206e-16
+      }
+    },
+    {
+      "physics": "thermal",
+      "case": "thermal_source_slab",
+      "nx": 16,
+      "ny": 1,
+      "field": "temperature",
+      "units": "K",
+      "l2": 0.0048828125000675016,
+      "linf": 0.004882812500113687,
+      "observed_order_l2": 1.9999999999879285,
+      "observed_order_linf": 1.9999999999790061,
+      "wall_seconds": 0.0024624000070616603,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": 0.0,
+        "integrated_source": 20.0,
+        "outward_flux_sum": 20.0,
+        "outward_boundary_flux": {
+          "left": 210.0,
+          "right": -190.0
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 1.270987965694571e-16
+      }
+    },
+    {
+      "physics": "thermal",
+      "case": "thermal_transient_sine",
+      "nx": 16,
+      "ny": 1,
+      "field": "temperature",
+      "units": "K",
+      "l2": 0.00036751428136541994,
+      "linf": 0.000517240973187949,
+      "observed_order_l2": 1.9964868382177554,
+      "observed_order_linf": 1.975459821217948,
+      "wall_seconds": 0.04054859999450855,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": -1.056932319443149e-13,
+        "integrated_source": 0.0,
+        "outward_flux_sum": 5.165353580654687,
+        "outward_boundary_flux": {
+          "left": 2.5826767903273486,
+          "right": 2.582676790327338
+        },
+        "storage_rate": -5.165353580654792,
+        "relative_linear_residual": 1.5496714668641516e-16,
+        "final_time": 0.02,
+        "dt": 0.0005
+      }
+    },
+    {
+      "physics": "electrostatics",
+      "case": "electric_parallel_plate",
+      "nx": 16,
+      "ny": 1,
+      "field": "potential",
+      "units": "V",
+      "l2": 4.624408753984291e-14,
+      "linf": 6.394884621840902e-14,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.002068999980110675,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": 4.1359030627651384e-25,
+        "integrated_source": 0.0,
+        "outward_flux_sum": 4.1359030627651384e-25,
+        "outward_boundary_flux": {
+          "left": -8.854187812799983e-10,
+          "right": 8.854187812799987e-10
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 2.8808813627476664e-16,
+        "electric_field_linf": 3.410605131648481e-13
+      }
+    },
+    {
+      "physics": "electrostatics",
+      "case": "electric_charged_slab_gauss",
+      "nx": 16,
+      "ny": 1,
+      "field": "potential",
+      "units": "V",
+      "l2": 0.0009765624999998022,
+      "linf": 0.0009765624999999722,
+      "observed_order_l2": 2.0000000000002753,
+      "observed_order_linf": 2.000000000000036,
+      "wall_seconds": 0.0018347000004723668,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": -1.6155871338926322e-26,
+        "integrated_source": 1.77083756256e-11,
+        "outward_flux_sum": 1.7708375625599985e-11,
+        "outward_boundary_flux": {
+          "left": 8.854187812799993e-12,
+          "right": 8.854187812799993e-12
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 4.465756789874894e-15,
+        "analytic_total_charge": 1.77083756256e-11,
+        "gauss_continuum_charge_error": 1.6155871338926322e-26,
+        "electric_field_linf": 8.881784197001252e-16
+      }
+    },
+    {
+      "physics": "thermal",
+      "case": "thermal_mms_2d",
+      "nx": 16,
+      "ny": 16,
+      "field": "temperature",
+      "units": "K",
+      "l2": 0.0016094822200395482,
+      "linf": 0.0031880386905249747,
+      "observed_order_l2": 2.008366739526423,
+      "observed_order_linf": 1.9663127055241625,
+      "wall_seconds": 0.019544199982192367,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": -3.552713678800501e-15,
+        "integrated_source": 8.025751715520638,
+        "outward_flux_sum": 8.025751715520634,
+        "outward_boundary_flux": {
+          "left": 2.0064379288801586,
+          "right": 2.0064379288801586,
+          "bottom": 2.0064379288801586,
+          "top": 2.0064379288801586
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 6.7458422815502446e-15,
+        "continuum_total_source": 8.0,
+        "source_quadrature_error": 0.02575171552063793
+      }
+    },
+    {
+      "physics": "electrostatics",
+      "case": "electrostatics_mms_2d",
+      "nx": 16,
+      "ny": 16,
+      "field": "potential",
+      "units": "V",
+      "l2": 0.0016094822200395482,
+      "linf": 0.0031880386905249747,
+      "observed_order_l2": 2.008366739526423,
+      "observed_order_linf": 1.9663127055241625,
+      "wall_seconds": 0.022974200022872537,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": -3.552713678800501e-15,
+        "integrated_source": 8.025751715520638,
+        "outward_flux_sum": 8.025751715520634,
+        "outward_boundary_flux": {
+          "left": 2.0064379288801586,
+          "right": 2.0064379288801586,
+          "bottom": 2.0064379288801586,
+          "top": 2.0064379288801586
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 6.7458422815502446e-15,
+        "continuum_total_source": 8.0,
+        "source_quadrature_error": 0.02575171552063793
+      }
+    },
+    {
+      "physics": "thermal",
+      "case": "thermal_linear_slab",
+      "nx": 32,
+      "ny": 1,
+      "field": "temperature",
+      "units": "K",
+      "l2": 4.1309368310034625e-13,
+      "linf": 6.821210263296962e-13,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.0033352999889757484,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": 0.0,
+        "integrated_source": 0.0,
+        "outward_flux_sum": 0.0,
+        "outward_boundary_flux": {
+          "left": 200.0,
+          "right": -200.0
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 2.0495186137532011e-16
+      }
+    },
+    {
+      "physics": "thermal",
+      "case": "thermal_source_slab",
+      "nx": 32,
+      "ny": 1,
+      "field": "temperature",
+      "units": "K",
+      "l2": 0.0012207031246980193,
+      "linf": 0.0012207031250568434,
+      "observed_order_l2": 2.0000000003768417,
+      "observed_order_linf": 1.9999999999664098,
+      "wall_seconds": 0.0027325999981258065,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": 0.0,
+        "integrated_source": 20.0,
+        "outward_flux_sum": 20.0,
+        "outward_boundary_flux": {
+          "left": 210.0,
+          "right": -190.0
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 2.7260773261620436e-16
+      }
+    },
+    {
+      "physics": "thermal",
+      "case": "thermal_transient_sine",
+      "nx": 32,
+      "ny": 1,
+      "field": "temperature",
+      "units": "K",
+      "l2": 9.177098651596726e-05,
+      "linf": 0.0001296274435238498,
+      "observed_order_l2": 2.001690291790272,
+      "observed_order_linf": 1.996465377992741,
+      "wall_seconds": 0.04218150000087917,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": -4.973799150320701e-14,
+        "integrated_source": 0.0,
+        "outward_flux_sum": 5.16915849263644,
+        "outward_boundary_flux": {
+          "left": 2.5845792463182216,
+          "right": 2.584579246318218
+        },
+        "storage_rate": -5.169158492636489,
+        "relative_linear_residual": 1.49875985107207e-16,
+        "final_time": 0.02,
+        "dt": 0.0005
+      }
+    },
+    {
+      "physics": "electrostatics",
+      "case": "electric_parallel_plate",
+      "nx": 32,
+      "ny": 1,
+      "field": "potential",
+      "units": "V",
+      "l2": 1.1594675696299515e-13,
+      "linf": 1.8474111129762605e-13,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.002090699999826029,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": -1.0960143116327617e-23,
+        "integrated_source": 0.0,
+        "outward_flux_sum": -1.0960143116327617e-23,
+        "outward_boundary_flux": {
+          "left": -8.854187812800082e-10,
+          "right": 8.854187812799972e-10
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 2.796732281782988e-16,
+        "electric_field_linf": 9.237055564881302e-13
+      }
+    },
+    {
+      "physics": "electrostatics",
+      "case": "electric_charged_slab_gauss",
+      "nx": 32,
+      "ny": 1,
+      "field": "potential",
+      "units": "V",
+      "l2": 0.0002441406249996471,
+      "linf": 0.00024414062499998092,
+      "observed_order_l2": 2.0000000000017932,
+      "observed_order_linf": 2.000000000000072,
+      "wall_seconds": 0.0033269000123254955,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "balance_error": -3.2311742677852644e-26,
+        "integrated_source": 1.77083756256e-11,
+        "outward_flux_sum": 1.770837562559997e-11,
+        "outward_boundary_flux": {
+          "left": 8.854187812799978e-12,
+          "right": 8.85418781279999e-12
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 1.7101248569373094e-14,
+        "analytic_total_charge": 1.77083756256e-11,
+        "gauss_continuum_charge_error": 3.2311742677852644e-26,
+        "electric_field_linf": 2.6645352591003757e-15
+      }
+    },
+    {
+      "physics": "thermal",
+      "case": "thermal_mms_2d",
+      "nx": 32,
+      "ny": 32,
+      "field": "temperature",
+      "units": "K",
+      "l2": 0.00040178883968372965,
+      "linf": 0.0008016429562843763,
+      "observed_order_l2": 2.002087242823203,
+      "observed_order_linf": 1.9916374152276237,
+      "wall_seconds": 0.5298710000060964,
+      "python_tracked_peak_bytes": 624231,
+      "metrics": {
+        "balance_error": -3.552713678800501e-14,
+        "integrated_source": 8.00642862143498,
+        "outward_flux_sum": 8.006428621434944,
+        "outward_boundary_flux": {
+          "left": 2.001607155358737,
+          "right": 2.001607155358735,
+          "bottom": 2.001607155358736,
+          "top": 2.0016071553587356
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 2.9044661933860824e-14,
+        "continuum_total_source": 8.0,
+        "source_quadrature_error": 0.006428621434979576
+      }
+    },
+    {
+      "physics": "electrostatics",
+      "case": "electrostatics_mms_2d",
+      "nx": 32,
+      "ny": 32,
+      "field": "potential",
+      "units": "V",
+      "l2": 0.00040178883968372965,
+      "linf": 0.0008016429562843763,
+      "observed_order_l2": 2.002087242823203,
+      "observed_order_linf": 1.9916374152276237,
+      "wall_seconds": 0.5032530000025872,
+      "python_tracked_peak_bytes": 616139,
+      "metrics": {
+        "balance_error": -3.552713678800501e-14,
+        "integrated_source": 8.00642862143498,
+        "outward_flux_sum": 8.006428621434944,
+        "outward_boundary_flux": {
+          "left": 2.001607155358737,
+          "right": 2.001607155358735,
+          "bottom": 2.001607155358736,
+          "top": 2.0016071553587356
+        },
+        "storage_rate": 0.0,
+        "relative_linear_residual": 2.9044661933860824e-14,
+        "continuum_total_source": 8.0,
+        "source_quadrature_error": 0.006428621434979576
+      }
+    },
+    {
+      "physics": "structural",
+      "case": "bar_tip",
+      "nx": 8,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 0.0,
+      "linf": 0.0,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.0025191999739035964,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "force_balance": 0.0,
+        "tip_displacement": 4e-06,
+        "relative_linear_residual": 1.198364490607514e-15,
+        "stress_linf": 2.3283064365386963e-10
+      }
+    },
+    {
+      "physics": "structural",
+      "case": "beam_tip",
+      "nx": 8,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 4.727522508504702e-16,
+      "linf": 8.994541222939745e-16,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.002333100012037903,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "force_balance": 5.529727786779404e-10,
+        "tip_displacement": 0.0031999999999991003,
+        "relative_linear_residual": 1.6560339335905698e-13,
+        "moment_balance": 7.776179700158536e-10,
+        "bending_moment_linf": 7.084963726811111e-10
+      }
+    },
+    {
+      "physics": "structural",
+      "case": "beam_uniform",
+      "nx": 8,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 1.7810186481803004e-16,
+      "linf": 3.389215991189687e-16,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.0021284999966155738,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "force_balance": 2.1464074961841106e-10,
+        "tip_displacement": 0.001199999999999661,
+        "relative_linear_residual": 2.2471470990992327e-13,
+        "moment_balance": 2.951310307253152e-10,
+        "bending_moment_linf": 2.6830093702301383e-10
+      }
+    },
+    {
+      "physics": "structural",
+      "case": "bar_tip",
+      "nx": 16,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 7.205136128982084e-22,
+      "linf": 1.2705494208814505e-21,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.001566199993249029,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "force_balance": -6.821210263296962e-13,
+        "tip_displacement": 4e-06,
+        "relative_linear_residual": 5.175214438678745e-15,
+        "stress_linf": 9.313225746154785e-10
+      }
+    },
+    {
+      "physics": "structural",
+      "case": "beam_tip",
+      "nx": 16,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 1.128549241007574e-15,
+      "linf": 1.992763593028357e-15,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.0017986000166274607,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "force_balance": 3.958120942115784e-09,
+        "tip_displacement": 0.003199999999998007,
+        "relative_linear_residual": 2.9232638531416716e-12,
+        "moment_balance": 3.0577211873605847e-09,
+        "bending_moment_linf": 2.8103386284783483e-09
+      }
+    },
+    {
+      "physics": "structural",
+      "case": "beam_uniform",
+      "nx": 16,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 5.671700638634124e-16,
+      "linf": 1.0161142760534148e-15,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.0017759999900590628,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "force_balance": 1.82626536116004e-09,
+        "tip_displacement": 0.0011999999999989838,
+        "relative_linear_residual": 1.143652037327987e-12,
+        "moment_balance": 1.463831722503528e-09,
+        "bending_moment_linf": 1.3496901374310255e-09
+      }
+    },
+    {
+      "physics": "structural",
+      "case": "bar_tip",
+      "nx": 32,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 1.377458023078025e-20,
+      "linf": 2.541098841762901e-20,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.002352700015762821,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "force_balance": 3.865352482534945e-12,
+        "tip_displacement": 3.999999999999974e-06,
+        "relative_linear_residual": 1.5327826695402698e-14,
+        "stress_linf": 5.180481821298599e-09
+      }
+    },
+    {
+      "physics": "structural",
+      "case": "beam_tip",
+      "nx": 32,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 1.876949044447023e-14,
+      "linf": 3.657144032054305e-14,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.00234540001838468,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "force_balance": 3.3585820347070694e-08,
+        "tip_displacement": 0.0031999999999634283,
+        "relative_linear_residual": 2.8311375681134995e-11,
+        "moment_balance": 3.6254277802072465e-08,
+        "bending_moment_linf": 3.5204720916226506e-08
+      }
+    },
+    {
+      "physics": "structural",
+      "case": "beam_uniform",
+      "nx": 32,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 7.533181492177086e-15,
+      "linf": 1.464345138202372e-14,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.009221999993314967,
+      "python_tracked_peak_bytes": 28100,
+      "metrics": {
+        "force_balance": 1.4435499906539917e-08,
+        "tip_displacement": 0.0011999999999853564,
+        "relative_linear_residual": 1.4684847373685173e-11,
+        "moment_balance": 1.4876604836899787e-08,
+        "bending_moment_linf": 1.4425495464820415e-08
+      }
+    },
+    {
+      "physics": "coupled",
+      "case": "coupled_free",
+      "nx": 8,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 1.6951196522202702e-19,
+      "linf": 4.336808689942018e-19,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.00405070002307184,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "stress_linf": 8.673617379884035e-08,
+        "force_balance": 0.0,
+        "left_reaction": 0.0,
+        "right_reaction": 0.0,
+        "temperature_linf": 5.684341886080802e-14,
+        "thermal_balance_error": 3.637978807091713e-12
+      }
+    },
+    {
+      "physics": "coupled",
+      "case": "coupled_restrained",
+      "nx": 8,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 1.5097490295967547e-19,
+      "linf": 2.7284841053187846e-19,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.004166699975030497,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "stress_linf": 7.450580596923828e-08,
+        "force_balance": 0.0,
+        "left_reaction": 360000.0000000002,
+        "right_reaction": -360000.0000000002,
+        "temperature_linf": 5.684341886080802e-14,
+        "thermal_balance_error": 3.637978807091713e-12
+      }
+    },
+    {
+      "physics": "coupled",
+      "case": "coupled_free",
+      "nx": 16,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 4.930455966928535e-19,
+      "linf": 1.0842021724855044e-18,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.004222299990942702,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "stress_linf": 2.38524477946811e-07,
+        "force_balance": -1.1641532182693481e-10,
+        "left_reaction": -1.1641532182693481e-10,
+        "right_reaction": 0.0,
+        "temperature_linf": 1.7053025658242404e-13,
+        "thermal_balance_error": -7.275957614183426e-12
+      }
+    },
+    {
+      "physics": "coupled",
+      "case": "coupled_restrained",
+      "nx": 16,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 5.19209429759797e-19,
+      "linf": 9.15557999784748e-19,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.0037094999861437827,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "stress_linf": 1.043081283569336e-07,
+        "force_balance": 0.0,
+        "left_reaction": 359999.9999999997,
+        "right_reaction": -359999.9999999997,
+        "temperature_linf": 1.7053025658242404e-13,
+        "thermal_balance_error": -7.275957614183426e-12
+      }
+    },
+    {
+      "physics": "coupled",
+      "case": "coupled_free",
+      "nx": 32,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 4.764278753684927e-18,
+      "linf": 8.239936510889834e-18,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.004943599982652813,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "stress_linf": 1.691355389077387e-06,
+        "force_balance": 1.3969838619232178e-09,
+        "left_reaction": 1.3969838619232178e-09,
+        "right_reaction": 0.0,
+        "temperature_linf": 2.2737367544323206e-13,
+        "thermal_balance_error": 1.4551915228366852e-11
+      }
+    },
+    {
+      "physics": "coupled",
+      "case": "coupled_restrained",
+      "nx": 32,
+      "ny": 1,
+      "field": "displacement",
+      "units": "m",
+      "l2": 4.37575352727612e-19,
+      "linf": 7.965657763027907e-19,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.019842500012600794,
+      "python_tracked_peak_bytes": 25900,
+      "metrics": {
+        "stress_linf": 5.960464477539063e-08,
+        "force_balance": 0.0,
+        "left_reaction": 359999.9999999999,
+        "right_reaction": -359999.9999999999,
+        "temperature_linf": 2.2737367544323206e-13,
+        "thermal_balance_error": 1.4551915228366852e-11
+      }
+    },
+    {
+      "physics": "fluids",
+      "case": "couette",
+      "nx": 6,
+      "ny": 6,
+      "field": "velocity_x",
+      "units": "m/s",
+      "l2": 5.983038648640005e-08,
+      "linf": 8.17298278499301e-08,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.22471859998768196,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "max_divergence": 0.0,
+        "net_boundary_flux": 0.0,
+        "pressure_residual": 0.0,
+        "steps": 300,
+        "time": 1.6,
+        "steady_converged": false,
+        "velocity_change_rate": 8.311388660652552e-07,
+        "time_completed": true,
+        "termination": "final_time",
+        "max_cfl": 0.032
+      }
+    },
+    {
+      "physics": "fluids",
+      "case": "poiseuille",
+      "nx": 6,
+      "ny": 6,
+      "field": "velocity_x",
+      "units": "m/s",
+      "l2": 0.006944422147803014,
+      "linf": 0.006944435482890893,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.40813470000284724,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "max_divergence": 0.0,
+        "net_boundary_flux": 0.0,
+        "pressure_residual": 0.0,
+        "steps": 291,
+        "time": 1.6,
+        "steady_converged": false,
+        "velocity_change_rate": 3.3691751008544884e-07,
+        "time_completed": true,
+        "termination": "final_time",
+        "max_cfl": 0.008247421476171047
+      }
+    },
+    {
+      "physics": "fluids",
+      "case": "couette",
+      "nx": 12,
+      "ny": 12,
+      "field": "velocity_x",
+      "units": "m/s",
+      "l2": 6.161015409282607e-08,
+      "linf": 8.638450699205436e-08,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 0.8723706000018865,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "max_divergence": 0.0,
+        "net_boundary_flux": 0.0,
+        "pressure_residual": 0.0,
+        "steps": 1176,
+        "time": 1.6,
+        "steady_converged": false,
+        "velocity_change_rate": 8.591939934705866e-07,
+        "time_completed": true,
+        "termination": "final_time",
+        "max_cfl": 0.0163265306122449
+      }
+    },
+    {
+      "physics": "fluids",
+      "case": "poiseuille",
+      "nx": 12,
+      "ny": 12,
+      "field": "velocity_x",
+      "units": "m/s",
+      "l2": 0.0017360884749346983,
+      "linf": 0.0017361064832502326,
+      "observed_order_l2": 2.000014178519902,
+      "observed_order_linf": 2.0000019839752845,
+      "wall_seconds": 0.6531406999856699,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "max_divergence": 0.0,
+        "net_boundary_flux": 0.0,
+        "pressure_residual": 0.0,
+        "steps": 1158,
+        "time": 1.6,
+        "steady_converged": false,
+        "velocity_change_rate": 3.478238889114265e-07,
+        "time_completed": true,
+        "termination": "final_time",
+        "max_cfl": 0.004145077127545246
+      }
+    },
+    {
+      "physics": "fluids",
+      "case": "couette",
+      "nx": 24,
+      "ny": 24,
+      "field": "velocity_x",
+      "units": "m/s",
+      "l2": 6.219215550694599e-08,
+      "linf": 8.776467569360236e-08,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 3.3378019999945536,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "max_divergence": 0.0,
+        "net_boundary_flux": 0.0,
+        "pressure_residual": 0.0,
+        "steps": 4656,
+        "time": 1.5999999999999945,
+        "steady_converged": false,
+        "velocity_change_rate": 8.679061502814277e-07,
+        "time_completed": true,
+        "termination": "final_time",
+        "max_cfl": 0.008247422680412371
+      }
+    },
+    {
+      "physics": "fluids",
+      "case": "poiseuille",
+      "nx": 24,
+      "ny": 24,
+      "field": "velocity_x",
+      "units": "m/s",
+      "l2": 0.00043400504113567934,
+      "linf": 0.0004340254435821027,
+      "observed_order_l2": 2.00005676726969,
+      "observed_order_linf": 2.0000039130937184,
+      "wall_seconds": 4.20423450000817,
+      "python_tracked_peak_bytes": null,
+      "metrics": {
+        "max_divergence": 0.0,
+        "net_boundary_flux": 0.0,
+        "pressure_residual": 0.0,
+        "steps": 4620,
+        "time": 1.6,
+        "steady_converged": false,
+        "velocity_change_rate": 3.512449389001942e-07,
+        "time_completed": true,
+        "termination": "final_time",
+        "max_cfl": 0.0020779217814558375
+      }
+    },
+    {
+      "physics": "fluids",
+      "case": "cavity_low_re_mass_only",
+      "nx": 24,
+      "ny": 24,
+      "field": "divergence",
+      "units": "1/s",
+      "l2": 1.688610651216989e-11,
+      "linf": 5.7832780231414915e-11,
+      "observed_order_l2": null,
+      "observed_order_linf": null,
+      "wall_seconds": 4.130710199999157,
+      "python_tracked_peak_bytes": 395538,
+      "metrics": {
+        "max_divergence": 5.7832780231414915e-11,
+        "net_boundary_flux": 0.0,
+        "pressure_residual": 9.661676993064838e-11,
+        "steps": 100,
+        "time": 0.1,
+        "steady_converged": false,
+        "velocity_change_rate": 1.7224048060058907,
+        "time_completed": true,
+        "termination": "final_time",
+        "max_cfl": 0.032196233765487546,
+        "reynolds_number_lid_height": 10.0
+      }
+    }
+  ],
+  "notes": [
+    "L2 is RMS over sampled cell centers or nodes; Linf is maximum absolute error.",
+    "Orders omitted for roundoff-limited exact nodal/linear fields and the finite-time Couette transient.",
+    "Python tracemalloc peaks are not process RSS or full native-library memory.",
+    "Single-run instrumented timings are descriptive, not comparative performance claims.",
+    "Cavity errors are divergence versus zero, not velocity validation against a benchmark."
+  ]
+}

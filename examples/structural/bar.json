@@ -1,0 +1,49 @@
+{
+  "id": "structural-example",
+  "schema_version": "1.0",
+  "physics": "structural",
+  "geometry": {
+    "kind": "line",
+    "length": 1.0,
+    "height": 1.0
+  },
+  "mesh": {
+    "nx": 24,
+    "ny": 1
+  },
+  "material": {
+    "young_modulus": 200000000000.0,
+    "area": 0.001,
+    "poisson_ratio": 0.3
+  },
+  "equation": {
+    "kind": "bar",
+    "distributed_load": 0.0
+  },
+  "boundaries": {
+    "left": {
+      "kind": "fixed"
+    },
+    "right": {
+      "kind": "force",
+      "value": 1000.0
+    }
+  },
+  "initial": {
+    "value": 300.0
+  },
+  "solver": {
+    "method": "steady",
+    "dt": 0.001,
+    "final_time": 0.1,
+    "max_steps": 10000,
+    "tolerance": 1e-08,
+    "max_iterations": 2000,
+    "output_interval": 10
+  },
+  "outputs": [],
+  "unit_system": "SI",
+  "provenance": {
+    "description": "UEMW reproducible input example"
+  }
+}

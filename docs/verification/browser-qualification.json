@@ -1,0 +1,74 @@
+{
+  "base_url": "http://127.0.0.1:8766",
+  "mode": "production frontend served by FastAPI",
+  "statistics": {
+    "startTime": "2026-12-15T14:51:38.186Z",
+    "duration": 35238.602999999996,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "workbench loads model controls and produces a thermal field",
+      "statuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "electrostatics example solves and exposes numerical results",
+      "statuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "fluids example solves and exposes numerical results",
+      "statuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "structural example solves and exposes numerical results",
+      "statuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "coupled example solves and exposes numerical results",
+      "statuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "invalid advanced model is clearly rejected",
+      "statuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "mobile workbench remains usable without horizontal overflow",
+      "statuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "transient playback never mixes earlier temperatures and final fluxes",
+      "statuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "mesh refinement compares actual scalar means and separates changed materials",
+      "statuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "one-row rectangle retains physical height and physical probe coordinates",
+      "statuses": [
+        "passed"
+      ]
+    }
+  ]
+}
